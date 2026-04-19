@@ -1,0 +1,85 @@
+.task-list {
+  font-size: 12px;
+}
+
+.no-task-msg {
+  font-size: 16px;
+}
+
+.search {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+.container {
+  width: 800px;
+  display: flex;
+  flex-direction: column;
+  border: 3px white solid;
+  margin: 0 auto;
+}
+
+.search-and-add-btn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%;
+}
+
+.task-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.task-list th,
+.task-list td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-list th {
+  background-color: #333;
+  color: white;
+  font-weight: 600;
+}
+
+.task-list tr:hover {
+  background-color: #f5f5f5;
+}
+
+.task-list th:nth-child(1),
+.task-list td:nth-child(1) {
+  width: 50%;
+}
+
+.task-list th:nth-child(2),
+.task-list td:nth-child(2) {
+  width: 30%;
+}
+
+.task-list th:nth-child(3),
+.task-list td:nth-child(3) {
+  width: 20%;
+}
